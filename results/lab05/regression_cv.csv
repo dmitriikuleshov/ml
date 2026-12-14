@@ -1,0 +1,9 @@
+parameters,CV mean,CV std,train mean
+"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 160}",3.8082007173357297,0.10006703603380203,3.4767865039548895
+"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__n_estimators': 160}",3.9306974570709774,0.08340164596533844,3.7061789896138677
+"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 80}",3.935490483360662,0.08125310262101128,3.7026602614136865
+"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 160}",4.006934055917442,0.09109869859741895,3.8128739520301242
+"{'model__learning_rate': 0.05, 'model__max_depth': 3, 'model__n_estimators': 80}",4.060887087895984,0.08596556568279982,3.9018259027114666
+"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 80}",4.102051631490496,0.09399313716411167,3.9580594758770236
+"{'model__learning_rate': 0.05, 'model__max_depth': 2, 'model__n_estimators': 160}",4.1023811065261455,0.08830066835573254,3.954687988257976
+"{'model__learning_rate': 0.05, 'model__max_depth': 2, 'model__n_estimators': 80}",4.289367289168986,0.09408961562240602,4.1849104251198215

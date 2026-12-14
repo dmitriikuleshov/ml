@@ -1,0 +1,13 @@
+parameters,CV mean,CV std,train mean
+"{'model__n_neighbors': 7, 'model__p': 2, 'model__weights': 'distance', 'scale': StandardScaler()}",0.8711336787323569,0.010908298413898145,1.0
+"{'model__n_neighbors': 3, 'model__p': 2, 'model__weights': 'uniform', 'scale': StandardScaler()}",0.8677283728087364,0.01226282733430267,0.9118204954559662
+"{'model__n_neighbors': 3, 'model__p': 2, 'model__weights': 'distance', 'scale': StandardScaler()}",0.8676281426112228,0.009454907302093873,1.0
+"{'model__n_neighbors': 7, 'model__p': 2, 'model__weights': 'uniform', 'scale': StandardScaler()}",0.8671120538752325,0.011050058148565422,0.8854553152015319
+"{'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'distance', 'scale': StandardScaler()}",0.8664067690676346,0.006388104197866247,1.0
+"{'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'uniform', 'scale': StandardScaler()}",0.8616056276959191,0.006340792922744236,0.8751969721724935
+"{'model__n_neighbors': 7, 'model__p': 2, 'model__weights': 'uniform', 'scale': 'passthrough'}",0.8334784250661778,0.02051672926074831,0.8546272626272625
+"{'model__n_neighbors': 7, 'model__p': 2, 'model__weights': 'distance', 'scale': 'passthrough'}",0.8323368373629321,0.018927447282261263,1.0
+"{'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'uniform', 'scale': 'passthrough'}",0.8313363093389797,0.01697218055071661,0.8408632271667033
+"{'model__n_neighbors': 15, 'model__p': 2, 'model__weights': 'distance', 'scale': 'passthrough'}",0.8309697866624232,0.01472752083123947,1.0
+"{'model__n_neighbors': 3, 'model__p': 2, 'model__weights': 'distance', 'scale': 'passthrough'}",0.8268246187363834,0.01324778407774155,1.0
+"{'model__n_neighbors': 3, 'model__p': 2, 'model__weights': 'uniform', 'scale': 'passthrough'}",0.8246252240587264,0.011787795951447988,0.8813060944260065
